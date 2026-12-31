@@ -42,6 +42,9 @@ h1 svg{width:100%;max-width:560px;height:auto;overflow:visible}
 .film button span{padding:6px 18px;border-radius:99px;background:#0a0d1ce6}
 .film button:hover{background:#0a0d1c26}
 .film button[hidden]{display:none}
+.side{display:flex;flex-direction:column;align-items:center;gap:14px}
+.yt{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:#0a0d1ce6;color:#fff;font-size:16px;font-weight:600}
+.yt:hover{color:#4de8ff}
 .shots{padding-block:clamp(56px,7vw,96px)}
 h2{margin:0 0 40px;font-size:clamp(32px,4vw,46px);line-height:1.1;color:#fff}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 28px}
@@ -79,9 +82,12 @@ figcaption{font-size:16px}
 <p>Survive the swarm, trace glowing vertices, and fuse upgrades into huge weapons.</p>
 <p class="soon">Coming to Google Play</p>
 </div>
+<div class="side">
 <div class="film" id="trailer">
 <video src="assets/trailer.mp4" poster="assets/trace.webp" width="720" height="1280" preload="none" controls playsinline aria-label="Euclid Ascending trailer"></video>
 <button type="button" id="play" hidden><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5L89 27.5V72.5L50 95L11 72.5V27.5Z" fill="#0a0d1ccc" stroke="#9fe8ff" stroke-width="5" stroke-linejoin="round"/><path d="M41 33L68 50L41 67Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg><span>Watch the trailer</span></button>
+</div>
+<a class="yt" href="https://www.youtube.com/watch?v=WVRWA7P-kc4">Watch on YouTube</a>
 </div>
 </div></section>
 <section class="shots" id="pictures"><div class="in">
